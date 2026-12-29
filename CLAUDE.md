@@ -6,6 +6,7 @@ Static six-page site: plain HTML, one stylesheet, one small script. No build ste
   - Pages: `index`, `services`, `how-it-works`, `about`, `work`, `contact` (`.html`)
   - `css/styles.css`: all styling. Colors and heading font are variables at the top.
   - `js/main.js`: contact form only.
+- `netlify.toml` tells Netlify to publish `site/`. Netlify project: `mimill-marketing`.
 - `design-source/` is the original Claude design export, for reference. Don't publish or edit it.
   `One-page-backup.dc.html` is an older one-page version with unfilled placeholders.
 
